@@ -1,0 +1,4 @@
+title = "babalu-yaml-env gitleaks configuration"
+
+[extend]
+useDefault = true
